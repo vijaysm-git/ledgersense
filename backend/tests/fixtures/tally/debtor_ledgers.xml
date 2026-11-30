@@ -1,0 +1,24 @@
+<ENVELOPE>
+  <HEADER><STATUS>1</STATUS></HEADER>
+  <BODY>
+    <DESC><STATICVARIABLES><SVCURRENTCOMPANY>Sample Company FY26</SVCURRENTCOMPANY></STATICVARIABLES><CMPINFO /></DESC>
+    <DATA>
+      <COLLECTION>
+        <LEDGER NAME="Customer One">
+          <PARENT>SALEM</PARENT>
+          <CLOSINGBALANCE> -? 64729 </CLOSINGBALANCE>
+          <ALTERID>12</ALTERID>
+        </LEDGER>
+        <LEDGER NAME="Customer Two">
+          <PARENT>ATTUR</PARENT>
+          <CLOSINGBALANCE />
+        </LEDGER>
+        <LEDGER NAME="Customer Three">
+          <PARENT>HOSUR</PARENT>
+          <CLOSINGBALANCE>100.50</CLOSINGBALANCE>
+          <ALTERID>14</ALTERID>
+        </LEDGER>
+      </COLLECTION>
+    </DATA>
+  </BODY>
+</ENVELOPE>
